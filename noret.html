@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noretsoret Christian Union E-Team | University of Nairobi</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+header{
+    background:#002147;
+    color:white;
+    padding:15px 0;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li{
+    display:inline;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:gold;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1504052434569-70ad5836ab65') center/cover no-repeat;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+section{
+    padding:80px 20px;
+    width:90%;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#002147;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:10px;
+    width:280px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:10px;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+}
+
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+}
+
+form button{
+    background:#002147;
+    color:white;
+    padding:10px;
+    border:none;
+    cursor:pointer;
+}
+
+form button:hover{
+    background:gold;
+    color:black;
+}
+
+footer{
+    background:#002147;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    nav ul{
+        flex-direction:column;
+        background:#002147;
+        display:none;
+        position:absolute;
+        right:20px;
+        top:60px;
+        padding:20px;
+    }
+
+    nav ul.show{
+        display:block;
+    }
+
+    .menu-btn{
+        display:block;
+        cursor:pointer;
+    }
+}
+.menu-btn{
+    display:none;
+    color:white;
+    font-size:24px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <img src="images/Noret.png" height="50" alt="Noretsoret Logo">
+    <h2>Noretsoret CU E-Team</h2>
+    <span class="menu-btn" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+        <li><a href="about.html">About</a></li>
+        <li><a href="meetings.html">Meetings</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="sermon.html">Sermons</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="join.html">Join Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<div class="hero">
+    <div>
+        <h1>Welcome to Noretsoret Christian Union</h1>
+        <p>University of Nairobi – Growing Together in Christ</p>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>Noretsoret Christian Union E-Team is a vibrant fellowship at the University of Nairobi dedicated to spiritual growth, discipleship, and outreach. We exist to nurture students in faith, leadership, and service to God and humanity.</p>
+</section>
+
+<section id="vision">
+    <h2 class="section-title">Vision & Mission</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Vision</h3>
+            <p>To raise God-fearing leaders who impact the campus and society for Christ.</p>
+        </div>
+        <div class="card">
+            <h3>Mission</h3>
+            <p>To evangelize, disciple, and empower students through fellowship, teaching, and outreach.</p>
+        </div>
+    </div>
+</section>
+
+<section id="meetings">
+    <h2 class="section-title">Weekly Meetings</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Wednesday Fellowship</h3>
+            <p>5:00 PM – Main Campus Hall</p>
+        </div>
+        <div class="card">
+            <h3>Friday Prayer Night</h3>
+            <p>7:00 PM – Prayer Room</p>
+        </div>
+        <div class="card">
+            <h3>Sunday Service</h3>
+            <p>10:00 AM – University Chapel</p>
+        </div>
+    </div>
+</section>
+
+<section id="leadership">
+    <h2 class="section-title">Leadership Team</h2>
+    <div class="card-container">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Chairperson</h3>
+            <p>Name Here</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Secretary</h3>
+            <p>Name Here</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200">
+            <h3>Treasurer</h3>
+            <p>Name Here</p>
+        </div>
+    </div>
+</section>
+
+<section id="sermons">
+    <h2 class="section-title">Sermons & Teachings</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Walking in Faith</h3>
+            <p>Speaker: Guest Minister</p>
+        </div>
+        <div class="card">
+            <h3>Power of Prayer</h3>
+            <p>Speaker: CU Leader</p>
+        </div>
+    </div>
+</section>
+
+<section id="events">
+    <h2 class="section-title">Upcoming Events</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Campus Evangelism</h3>
+            <p>Date: 20th March</p>
+        </div>
+        <div class="card">
+            <h3>Leadership Training</h3>
+            <p>Date: 5th April</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title">Gallery</h2>
+    <div class="card-container">
+        <div class="card"><img src="https://via.placeholder.com/300x200"></div>
+        <div class="card"><img src="https://via.placeholder.com/300x200"></div>
+        <div class="card"><img src="https://via.placeholder.com/300x200"></div>
+    </div>
+</section>
+
+<section id="join">
+    <h2 class="section-title">Join Us</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Why would you like to join?"></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>Email: noretsoretcu@gmail.com</p>
+    <p>Phone: +254 700 000 000</p>
+    <p>Location: University of Nairobi Main Campus</p>
+</section>
+
+<footer>
+    <p>© 2026 Noretsoret Christian Union E-Team | University of Nairobi</p>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("show");
+}
+
+function submitForm(){
+    alert("Thank you for joining Noretsoret CU! We will contact you soon.");
+    return false;
+}
+</script>
+
+</body>
+</html>
